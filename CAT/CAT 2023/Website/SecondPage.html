@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang = "en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name= "viewport" content="width=device-width, initial-scale=1.0">
+    <title> Research page</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap" rel="stylesheet">
+
+    <style>
+
+        body {
+          margin: 0;  
+          font-family: 'Prompt', sans-serif;
+          color : white;
+          background: #202731;
+          overflow-x: hidden ;
+
+     }
+     nav {
+        width: 70vw;
+        min-width: 600px;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        margin: 0;
+
+     }
+
+     a{
+        position: relative;
+        text-decoration: none;
+        font-family: 'Poppins', sans-serif;
+        color: #a0a0a0;
+        font-size: 18px;
+        letter-spacing: 0.5px;
+        padding: 0 10px;
+     }
+
+     a::after{
+        content: "";
+        position: absolute;
+        background-color: rgb(102, 10, 138) ;
+        height: 4px;
+        width: 0;
+        left: 0;
+        bottom: -10px;
+        transform: 0.3s;
+
+     }
+     .a1::after{
+        content: "";
+        position: absolute;
+        background-color: #202731;
+        height: 4px;
+        width: 0;
+        left: 0;
+        bottom: -10px;
+        transform: 0.3s;
+
+     }
+     a:hover{
+        color: white;
+     }
+
+     a:hover::after{
+        width: 100%;
+     }
+     .header{
+      font-size: 50px;
+      padding: 30px;
+      text-align: center;
+     }
+     .header h1{
+      font-size: 50px;
+     }
+   
+     section{
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        min-height: 400px;
+        padding: 100px 20vw;
+     }
+     
+    
+     .blue {
+        
+        background-image: linear-gradient(to bottom right,rgb(102, 10, 138) , rgb(45, 49, 146));
+;
+     }
+
+     .red{
+        background: #202731;
+     }
+
+     .curve{
+       position: absolute;
+       height: 225px;
+       width: 100%;
+       bottom: 0;  
+     }
+     .curve2 {
+        position: absolute;
+        height: 225px;
+        width: 100%;
+        top: 0;
+     }
+
+     .curve::before{
+       content: ''; 
+       display: block; 
+       position: absolute;
+       border-radius: 100% 50%; 
+       width: 55%;
+       height: 100%;
+       background-image: linear-gradient(to bottom right,  rgb(89, 34, 120),   rgb(45, 49, 146));
+       background-color:  rgb(21, 29, 148);
+       transform: translate(85%, 60%);
+        }
+        .curve2::before{
+        content: ''; 
+       display: block; 
+       position: absolute;
+       border-radius: 100% 50%; 
+       width: 55%;
+       height: 100%;
+       background-color:#202731;
+       transform: translate(85%, -52%); 
+        }
+
+     .curve::after{
+        content: ''; 
+       display: block; 
+       position: absolute;
+       border-radius: 100% 50%;
+       width: 55%;
+       height: 100%;
+       background-color: #202731  ; 
+       transform: translate(-4%, 40%);
+       z-index: 2;
+     }
+     .curve2::after{
+        content: ''; 
+       display: block; 
+       position: absolute;
+       border-radius: 100% 50%;
+       width: 55%;
+       height: 100%;
+        
+       background-image: linear-gradient(to bottom right,  rgb(89, 34, 120),   rgb(45, 49, 146));
+
+       transform: translate(-10%, -53.7%);
+       z-index: 2;
+     }
+    table{
+        border-collapse: collapse;
+    }
+    td, th {
+        border: 1px solid;
+    }
+    hr {
+        background-color: rgb(102, 10, 138);
+    }
+    </style>
+
+</head>
+    <body>
+        <section class="red"> 
+        <h1 align = "center" class="header">Discussion and analysis</h1>
+             
+
+            <nav>
+                <a href="HomePage.html">Home</a> 
+                <a href="SecondPage.html">Research</a>
+                <a href="ThirdPage.html">Findings</a>
+             </nav>
+          
+             <div class="curve">
+            
+             </div>
+        </section>
+
+        <section class="blue">
+            <h2>Instant messaging</h2>
+            <h3>What is instant messaging?</h3>
+            <p><cite>Real-time messaging: Instant Messaging is like SMS without the cost. You type a message and the receiver in immediately notified </cite>(if they are not on the app)<cite>
+                 or immediately sees the message </cite>(if they are in the app).<cite> IM applications such as WhatsApp, Snapchat and Facebook Messenger are popular chat services </cite>From the <i>Computers, part of your life Grade 12</i> textbook. </p>
+            <img src="Figure1.png" alt="Figure 1 : Pie chart of responses">
+            <p>Participants were asked if they used instant messaging. 24 out of the 25 chose “Yes” while 1 out of the 25 chose “No”. This shows us that one in twenty-five people do not use instant messaging.</p>
+            <table>
+                <tr>
+                    <th colspan="3" width = "300">Do you use instant messaging</th>
+                </tr>
+                <tr>
+                    <th> </th>
+                    <th>Yes</th>
+                    <th>No</th>
+                </tr>
+                <tr>
+                    <td>Male</td>
+                    <td>15</td>
+                    <td>1</td>
+                </tr>
+                <tr>
+                    <td>Female</td>
+                    <td>9</td>
+                    <td>0</td>
+                </tr>
+            </table>
+            <p>To be more specific, 15 out of the 25 people were Male and chose “Yes” while 1 male chose “No”. 9 out of the 25 people were “Female” and all chose “Yes”. This shows that some people are still hesitant into moving to instant messaging.</p>
+            <h3>On a scale from 1 to 10 how often do people use instant messaging?</h3>
+            <p>According to the data collected from Worcester Gymnasiums learners most of them use instant messaging on a daily basis.  1 out of the 25 learners (4%) chose 3, 3 out of the 25 (12%) chose 4, 1 out of 25 (4%) chose 5, 2 out of the 25 (8%) chose 6, 2 out of 25 (8%) chose 7, 7 out of 25 (28%) chose 8, 4 out of 25 (16%) chose 9 and 10 out of 25 (20%) chose 10.</p>
+            <img src="Figure2.png" alt="Figure 2 : Pie chart f peoples usage of instant messaging" width="400" height="300">
+
+            <h3>Why do people use instant messaging?</h3>
+            <p>People use Instant messaging because it offers users a swift, convenient, and flexible communication, providing faster interactions than emails, cheaper communication than SMS and more direct connections than other asynchronous  methods. It allows chatting across diverse devices creating a platform for easy interaction.  Within enterprises, instant messaging systems enable users to display availability, converse, share files, and conduct group meetings. </p>
+
+            <h3>Why is instant messaging important?</h3>
+            <p>Instant Messaging has become an important aspect in our daily lives. It allows the users to communicate in real-time for urgent updates or discussions, direct and personal connections, have back-and-forth conversations anywhere on the planet and work remotely from home.</p>
+    
+        </section>
+        <section >
+            <div class = "curve2"></div>
+            <h2>Business world</h2>
+            <h3>What is meant by the term 'Business world'</h3>
+            <p>The term “Business world” refers to the collective environment and interactions related to commerce, trade, and economic activities conducted by organizations.</p>
+
+            <h3>What positive impact does instant messaging have on the business world?</h3>
+           <p>Benifits of instant messaging in the workplace inclue :</p>
+            <ul>
+                <li>Instant messaging allows users in a work environment to facilitate short, sharp conversations and share information quickly.  </li>
+                <li>Instant messaging platforms have better and simpler user interfaces that captures peoples’ attention quicker than emails.</li>
+                <li>Instant messaging allows businesses to communicate to different branches across the world in real time, allowing businesses to share information and ideas.</li>
+                <li>Instant messaging platforms are easy to use, requiring minimal technical skill, making them a democratic communication medium in the workplace.</li>
+            </ul>
+
+            <h3>What are 4 examples of instant messaging?</h3>
+            <p> <cite>Many people are used to using these systems in their personal lives as they keep up lines of communication with family and friends. There are many instant messaging programs for business, too, often coming as part of other software packages.  Examples include WhatsApp, Skype, Facebook Messenger, Google Hangouts, WeChat, Telegram, Slack – just to name a few. <a href="https://www.alert-software.com/blog/disadvantages-of-instant-messaging-for-business" >(Duncan, 2022)</a></cite></p>
+            <table>
+                <tr>
+                    <th colspan="2">Platforms</th>
+                </tr>
+                <tr>
+                    <td>WhatsApp</td>
+                    <td>15</td>
+                </tr>
+                <tr>
+                    <td>Instagram (Direct Messaging)</td>
+                    <td>7</td>
+                </tr>
+                <tr>
+                    <td>Telegram</td>
+                    <td>0</td>
+                </tr>
+                <tr>
+                    <td>Snapchat</td>
+                    <td>2</td>
+                </tr>
+                <tr>
+                    <td>Facebook Messenger</td>
+                    <td>0</td>
+                </tr>
+            </table>
+            <p>According to the learners of Worcester Gymnasium WhatsApp is the most used instant messaging platform followed by Instagrams Direct messaging and Snapchat.</p>
+            <p>These instant messaging platforms allow users to :</p>
+            <ul >
+                <li>Create group chats – The ability to create and participate in group conversations with multiple participants.</li>
+                <li>Voice and Video calls – Integrated audio and video calling features for real-time voice and video communication.</li>
+                <li>Screen Sharing – The ability to share one’s screen with others to demonstrate or collaborate on tasks.</li>
+                <li>Presence Indicators – Showing whether someone is online, offline, or unavailable.</li>
+                <li>Polls and Surveys – The ability to create and conducting polls or surveys within chat conversations to make quick decisions.</li>
+            </ul>
+            <h3>What are the consequences of instant messaging?</h3>
+            <p>Instant messaging in business poses productivity challenges like potential misuse, with employees spending too much time chatting, and notifications proved distracting during focused tasks. External platforms on public networks can be intercepted or hacked, compromising classifies files. Instant messaging becomes unwieldy/ overwhelming with larger audiences in a work environment.</p>
+            <br>
+            
+            <div class="curve"></div>
+        </section>
+       <section class = "blue">
+         <h2>Future of instant messaging</h2>
+         <h3>Would it be better if a business uses instant messaging?</h3>
+         <p>Whether businesses should use instant messaging over emails depends on the specific context, communication needs, and the preferences of the organization and its employees. Although instant messaging provides real-time communication it is not seen as a form of formality. Emails are used for larger audiences for announcements or updates which makes it more suitable for businesses to use. Businesses must use Instant Messaging for emergency uses and quick decisions only and stay with the use of emails for documentations and formality.</p>     
+         
+         <h3>Does instant messaging improve communication?</h3>
+         <p>Instant messaging significantly improves communication by providing real-time interaction, increasing efficiency, fostering informal discussions, and promoting collaboration among teams. It transcends geographical barriers, supports multimedia sharing, and reduces email clutter. </p>
+         
+
+
+       </section>
+        <footer>
+            <h2>&copy; Copyright Reserved</h2>
+        </footer>
+
+    </body>
+
+</html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang = "en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name= "viewport" content="width=device-width, initial-scale=1.0">
+    <title> Home Page</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+          margin: 0;  
+          font-family: 'Prompt', sans-serif;
+          color : white;
+          background: #202731;
+          overflow-x: hidden ;
+
+     }
+     nav {
+        width: 70vw;
+        min-width: 600px;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        margin: 0;
+
+     }
+
+     a{
+        position: relative;
+        text-decoration: none;
+        font-family: 'Poppins', sans-serif;
+        color: #a0a0a0;
+        font-size: 18px;
+        letter-spacing: 0.5px;
+        padding: 0 10px;
+     }
+
+     a::after{
+        content: "";
+        position: absolute;
+        background-color: rgb(102, 10, 138) ;;
+        height: 4px;
+        width: 0;
+        left: 0;
+        bottom: -10px;
+        transform: 0.3s;
+
+     }
+     .a1::after{
+        content: "";
+        position: absolute;
+        background-color: #202731;
+        height: 4px;
+        width: 0;
+        left: 0;
+        bottom: -10px;
+        transform: 0.3s;
+
+     }
+     a:hover{
+        color: white;
+     }
+
+     a:hover::after{
+        width: 100%;
+     }
+     .header{
+      font-size: 50px;
+      padding: 30px;
+      text-align: center;
+     }
+     .header h1{
+      font-size: 50px;
+     }
+   
+     section{
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        min-height: 400px;
+        padding: 100px 20vw;
+     }
+     
+    
+     .blue {
+        
+        background-image: linear-gradient(to bottom right,rgb(102, 10, 138) , rgb(45, 49, 146));
+;
+     }
+
+     .red{
+        background: #202731;
+     }
+
+     .curve{
+       position: absolute;
+       height: 225px;
+       width: 100%;
+       bottom: 0;  
+     }
+     .curve2 {
+        position: absolute;
+        height: 225px;
+        width: 100%;
+        top: 0;
+     }
+
+     .curve::before{
+       content: ''; 
+       display: block; 
+       position: absolute;
+       border-radius: 100% 50%; 
+       width: 55%;
+       height: 100%;
+       background-image: linear-gradient(to bottom right,  rgb(89, 34, 120),   rgb(45, 49, 146));
+       transform: translate(85%, 60%);
+        }
+        .curve2::before{
+        content: ''; 
+       display: block; 
+       position: absolute;
+       border-radius: 100% 50%; 
+       width: 55%;
+       height: 100%;
+       background-color:#202731;
+       transform: translate(85%, -52%); 
+        }
+
+     .curve::after{
+        content: ''; 
+       display: block; 
+       position: absolute;
+       border-radius: 100% 50%;
+       width: 55%;
+       height: 100%;
+       background-color: #202731  ; 
+       transform: translate(-4%, 40%);
+       z-index: 2;
+     }
+     .curve2::after{
+        content: ''; 
+       display: block; 
+       position: absolute;
+       border-radius: 100% 50%;
+       width: 55%;
+       height: 100%;
+       background-image: linear-gradient(to top left,  rgb(45, 49, 146), rgb(73, 27, 100)  );
+       transform: translate(-10%, -53.7%);
+       z-index: 2;
+     }
+    table{
+        border-collapse: collapse;
+    }
+    td, th {
+        border: 1px solid;
+    }
+     
+     
+
+
+    </style>
+
+</head>
+    <body>
+
+        <section class="red"> 
+        <h1 align = "center" class="header">Findings</h1>
+             <nav>
+                <a href="HomePage.html">Home</a> 
+                <a href="SecondPage.html">Research</a>
+                <a href="ThirdPage.html">Findings</a>
+             </nav>
+             <br>
+          
+             <div class="curve">
+            
+             </div>
+        </section>
+
+        <section class="blue">
+            <h2>Findings</h2>
+            <h3>Platforms</h3>
+            <p>A database was created from the google form made up of data collected from students about their knowledge on instant messaging.   According to the data collected, 14 out of the 16 males use instant messaging and uses it on a daily basis. This shows us how popular and addictive instant messaging can be in the youth. These are high school students, meaning that they will try to incorporate instant messaging in their work environment when they graduate. Participants were given a list of platforms they are most familiar with - (Table 1: Table of Popular platforms). WhatsApp is the most popular and trusted platform in the entire world.</p>
+            <img src="Figure3.png" alt="Number of males that use instant messaging on a daily basis">
+       
+            <h3>Email vs Instant messaging</h3>
+            <p>The real question is when to use emailing and instant messaging in the workplace. Emailing has become a huge asset in major businesses by helping their old consumers receive updates, appointments and offers. Emailing also creates a sense of formality and documentation meaning that the user will feel safer receiving an email from a major compony than receiving an instant message from the same company. According to the database 16 out of the 25 participants are aware that their parents use Instant Messaging in their workplace. The other 9 participants’ parents do not use instant messaging but either email, Microsoft teams, phone callings, video conferencing, SMSing and face to face confrontation. Instant messaging in this case should only be used in case of emergency or important discussions where the user needs immediate response.</p>
+            <img src="instant-messaging-vs-email.jpg" alt="Image of a laptop displaying = email or instant messaging" width="300">
+            <br>
+            <br>
+        </section>
+        <section >
+            <div class = "curve2"></div>
+           <h2>Conclusion</h2>
+           <p>Taking everything into account, Instant messaging has emerged as a powerful communication tool with wide-ranging implications across various domains. In the business world, it offers real-time interactions, improves collaboration, and promotes efficient communication. While instant messaging possesses advantages such as immediate feedback, informal discussions, and reduces email clutter it can also can also be a major disadvantage if not managed properly.
+            The data collected by the Google Form  shows that instant messaging has a huge impact on high school leaners taking the focus question in account for. They are aware of their parents using Instant Messaging in the workplace and the scale of their usage is greater than the average person meaning that they will incorporate instant messaging as a norm in the workplace when they graduate.  Whether this is a good or bad thing depends on the person and how disciplined they are but can have a positive impact on businesses and their employees if practiced correctly. 
+            </p>
+        </section>
+        <footer>
+            <h2>&copy; Copyright Reserved</h2>
+        </footer>
+
+    </body>
+
+</html>
